@@ -25,7 +25,7 @@ All of this (VLANs, DHCP, DNS, intranet, NAT/PAT, ACLs, IP addressing) is alread
 |-------|---------|------------|---------------|--------|---------|
 | A | Static | No (baseline) | [Modele-A.pkt](networks/Modele-A.pkt) | [Model_A.md](documentation/Model_A.md) | [raw_results_A.md](results/raw_results_A.md) |
 | B | Static + floating static routes | Yes | [ModeleB.pkt](networks/ModeleB.pkt) | [Model_B.md](documentation/Model_B.md) | [raw_results_B.md](results/raw_results_B.md) |
-| C | OSPF | No | *coming soon* | [Model_C.md](documentation/Model_C.md) | [raw_results_C.md](results/raw_results_C.md) |
+| C | OSPF | No | [Model-C.pkt](networks/Model-C.pkt) | [Model_C.md](documentation/Model_C.md) | [raw_results_C.md](results/raw_results_C.md) |
 | D | OSPF | Yes | [ModeleD.pkt](networks/ModeleD.pkt) | [Model_D.md](documentation/Model_D.md) | [raw_results_D.md](results/raw_results_D.md) |
 
 For B and D, the extra link between R-PROD and R-LOG uses `10.255.0.8/30`: R-PROD G0/2 = `10.255.0.9`, R-LOG G0/2 = `10.255.0.10`.
@@ -91,7 +91,7 @@ networks/
 ├── Commun-base.pkt       common base network
 ├── Modele-A.pkt
 ├── ModeleB.pkt
-├── ModeleC.pkt           (coming soon)
+├── Model-C.pkt
 └── ModeleD.pkt
 documentation/            one report per model (config, routing tables, analysis)
 ├── Model_A.md ... Model_D.md
